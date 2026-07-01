@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0691/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 楞嚴經秘錄
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X13/X13n0283.xml
+    old_id: X13n0283
+hash: sha256:762a394ca27a77e29a658780253ef100693d8b66ed1d3ae3af5ff1e1a15be8da

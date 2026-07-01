@@ -1,0 +1,220 @@
+canonical_identifier: bkk:krp/KR6j0691/v1
+canonical_location: https://kanripo.org/bkk/KR6j0691/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 楞嚴經秘錄
+  identifiers:
+    alt_id:
+    - X13n0283
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X13/X13n0283.xml
+    old_id: X13n0283
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0691_000.yaml, hash: 'sha256:762a394ca27a77e29a658780253ef100693d8b66ed1d3ae3af5ff1e1a15be8da'}
+  - {seq: 1, filename: KR6j0691_001.yaml, hash: 'sha256:ae6677ba5439b0c31c0ba0ba52ad67680a83090d3408a6785421366727cbc919'}
+  - {seq: 2, filename: KR6j0691_002.yaml, hash: 'sha256:6602ef7ec5d973bf8f4a0c689203dd6fb66fc162081983506050f950a7cc72b0'}
+  - {seq: 3, filename: KR6j0691_003.yaml, hash: 'sha256:3818da7d42dc55bf4b0ea13021b7acaa9d17ffa6d7e0e970c669c22d5af70ed6'}
+  - {seq: 4, filename: KR6j0691_004.yaml, hash: 'sha256:3af8357dc067c391f345188c6ef58ac205c56875d339ca7ac50084ccae9a76e7'}
+  - {seq: 5, filename: KR6j0691_005.yaml, hash: 'sha256:3265a6c80b331c3635c57c670a139510dee4a9a4651c524fc72ad254a0947bfd'}
+  - {seq: 6, filename: KR6j0691_006.yaml, hash: 'sha256:463bdf568e0d38901f257a56250d2787cfca3c707c2257bb4e896b0b316f1154'}
+  - {seq: 7, filename: KR6j0691_007.yaml, hash: 'sha256:c61a02b8b1235d21197224dca502e53273cb2ee973588f7e8be7c23cd435924e'}
+  - {seq: 8, filename: KR6j0691_008.yaml, hash: 'sha256:964515c0d31b2062ae6b4c0e7a60cc71f561f4198c03b664eb2477466af7c524'}
+  - {seq: 9, filename: KR6j0691_009.yaml, hash: 'sha256:248d93015bc7c057c6a2a30c90341849d52df4cc705808348c0d3cd5eb4f80e3'}
+  - {seq: 10, filename: KR6j0691_010.yaml, hash: 'sha256:1c17f421cca3f1dd5b730e20acb73ccb8e6b6f51d91891ec472cdee8109b5e53'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0691_001.markers.yaml, hash: 'sha256:9baf85174750d54cad35ccf7ef7e73f87663a625bebba43a56ebaa6de13ba153'}
+  - {seq: 2, role: markers, filename: assets/KR6j0691_002.markers.yaml, hash: 'sha256:4706da2029da3633db6b6af61d74d7a42f2d038719afb39a32fff12f9ed7bbe5'}
+  - {seq: 3, role: markers, filename: assets/KR6j0691_003.markers.yaml, hash: 'sha256:a78860391d77ab0c14a343c49744cb398bdf1f76039d825b1e8da773c2a93e7e'}
+  - {seq: 4, role: markers, filename: assets/KR6j0691_004.markers.yaml, hash: 'sha256:5b0356df1fbdf21b5bd33f6d4ba34db0077fd498954d018c21e1df3fd01a9594'}
+  - {seq: 5, role: markers, filename: assets/KR6j0691_005.markers.yaml, hash: 'sha256:b6017575ce1be6f5916e76574d4443869f47cab1f558a11d94a8adef86cbcf36'}
+  - {seq: 6, role: markers, filename: assets/KR6j0691_006.markers.yaml, hash: 'sha256:4e0cb36806328c3f00ef84567d4234449fc92588de785cb7bedeaa3c2a8f75e8'}
+  - {seq: 7, role: markers, filename: assets/KR6j0691_007.markers.yaml, hash: 'sha256:9e8c8c21f680990d32377d7dc8f7337abfc91a25d7276ee4b751ad8f16c9b25b'}
+  - {seq: 8, role: markers, filename: assets/KR6j0691_008.markers.yaml, hash: 'sha256:5e8e6e8b2aa3fc273ef2c620b97f48df7551c90a145e69acf90b6315316023a4'}
+  - {seq: 9, role: markers, filename: assets/KR6j0691_009.markers.yaml, hash: 'sha256:d8c97c19a2ff24f2729ff88d31270df65df4eee13d80e125ae7757101de971f8'}
+  - {seq: 10, role: markers, filename: assets/KR6j0691_010.markers.yaml, hash: 'sha256:07d734893f546f20d5548d9f2eb4680e2db25f685ae5759cbb15007c73508a5a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0691_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 27549
+  label: 大佛頂首楞嚴秘錄卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0691_X_001-mulu-1
+    span:
+    - body
+    - 14
+    - 14
+  label: 題目
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0691_X_001-mulu-2
+    span:
+    - body
+    - 48
+    - 48
+  label: 大佛下法題
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0691_X_001-mulu-3
+    span:
+    - body
+    - 2924
+    - 2924
+  label: 唐天下人目
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0691_X_001-mulu-4
+    span:
+    - body
+    - 2938
+    - 2938
+  label: 經文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0691_X_001-mulu-5
+    span:
+    - body
+    - 3028
+    - 3028
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0691_X_001-mulu-6
+    span:
+    - body
+    - 9054
+    - 9054
+  label: 正宗分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0691_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 28211
+  label: 大佛頂首楞嚴祕錄卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6j0691_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 21497
+  label: 大佛頂首楞嚴秘錄卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6j0691_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 25887
+  label: 大佛頂首楞嚴秘錄卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6j0691_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 21758
+  label: 大佛頂首楞嚴秘錄卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6j0691_X_006-juan-start
+    span:
+    - body
+    - 0
+    - 19933
+  label: 大佛頂首楞嚴秘錄卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6j0691_X_007-juan-start
+    span:
+    - body
+    - 0
+    - 13558
+  label: 大佛頂首楞嚴秘錄卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6j0691_X_008-juan-start
+    span:
+    - body
+    - 0
+    - 25701
+  label: 大佛頂首楞嚴秘錄卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6j0691_X_009-juan-start
+    span:
+    - body
+    - 0
+    - 14474
+  label: 大佛頂首楞嚴秘錄卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6j0691_X_010-juan-start
+    span:
+    - body
+    - 0
+    - 12732
+  label: 大佛頂首楞嚴秘錄卷第十
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6j0691_X_010-mulu-1
+    span:
+    - body
+    - 12171
+    - 12171
+  label: 流通分
+  type: mulu
+  level: 1
+hash: sha256:5f2f8f61349fe19c8676f33e8bbd97344fdb8711c9a880a894bb9bce23dc3974
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
